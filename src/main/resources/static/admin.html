@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manage buses</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Semi+Condensed:wght@700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="admin">
+  <header>
+    <h1>Manage buses</h1>
+    <nav><a href="index.html">Track buses</a><a href="admin.html">Manage buses</a></nav>
+  </header>
+  <main>
+    <form id="add"><input id="number" placeholder="Bus number" maxlength="20" required><select id="route" aria-label="Route"></select><button>Add bus</button></form>
+    <p id="message" role="status"></p>
+    <section id="buses"></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
